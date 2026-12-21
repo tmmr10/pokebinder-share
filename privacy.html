@@ -42,7 +42,9 @@
   <p>Für Kartendaten, Preise und Wechselkurse ruft die App öffentliche Daten von folgenden Diensten ab. Dabei werden keine persönlichen Daten gesendet; technisch bedingt sieht der jeweilige Dienst deine IP-Adresse.</p>
   <ul>
     <li><strong>TCGdex</strong> (api.tcgdex.net, assets.tcgdex.net) – Kartendaten und Kartenbilder. Übermittelt werden nur die Suchanfragen zu Karten bzw. Sets.</li>
-    <li><strong>GitHub</strong> – Preisdaten und ein Erkennungsindex für den Scanner werden als Dateien von GitHub geladen.</li>
+    <li><strong>Cloudflare</strong> (workers.dev, Cloudflare, Inc., USA) – Preisverläufe und Zuordnungen von Karten zu Preisen, Namen und Bildern. Wir stellen sie dort als Dateien bereit; übermittelt wird nur, welche Datei abgerufen wird.</li>
+    <li><strong>TCGplayer</strong> (tcgplayer-cdn.tcgplayer.com, TCGplayer, Inc., USA) – Bilder japanischer Karten, für die TCGdex kein Bild hat, und Bilder japanischer Booster-Packungen. Übermittelt wird nur die Produktnummer des Bildes.</li>
+    <li><strong>GitHub</strong> (raw.githubusercontent.com, GitHub, Inc., USA) – ein Erkennungsindex für den Scanner, der als Datei geladen wird.</li>
     <li><strong>Europäische Zentralbank</strong> – tägliche Wechselkurse für die Währungsumrechnung.</li>
   </ul>
 
@@ -89,7 +91,9 @@
   <p>For card data, prices and exchange rates the app fetches public data from the services below. No personal data is sent; for technical reasons each service sees your IP address.</p>
   <ul>
     <li><strong>TCGdex</strong> (api.tcgdex.net, assets.tcgdex.net) – card data and card images. Only the card or set queries are transmitted.</li>
-    <li><strong>GitHub</strong> – price data and a recognition index for the scanner are downloaded as files from GitHub.</li>
+    <li><strong>Cloudflare</strong> (workers.dev, Cloudflare, Inc., USA) – price histories and the files that match cards to prices, names and images. We provide them there as files; only which file is requested is transmitted.</li>
+    <li><strong>TCGplayer</strong> (tcgplayer-cdn.tcgplayer.com, TCGplayer, Inc., USA) – images of Japanese cards that TCGdex has no image for, and images of Japanese booster packs. Only the product number of the image is transmitted.</li>
+    <li><strong>GitHub</strong> (raw.githubusercontent.com, GitHub, Inc., USA) – a recognition index for the scanner, downloaded as a file.</li>
     <li><strong>European Central Bank</strong> – daily exchange rates for currency conversion.</li>
   </ul>
 
