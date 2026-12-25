@@ -67,6 +67,9 @@
   <h2>Absturzberichte</h2>
   <p>Stürzt die App ab oder tritt ein Fehler auf, sendet sie einen Bericht an <strong>Firebase Crashlytics</strong> (Google). Er enthält den Fehler und die Stelle im Programm, Gerätemodell, iOS- und App-Version, den Zeitpunkt und eine zufällige Installations-ID. Deine Karten, Fotos und Kontodaten fügen wir nicht hinzu. Die Berichte dienen nur dazu, Fehler zu beheben. Außerdem geht bei jedem Start der App eine kurze Meldung ein, damit wir sehen, wie viele Starts ohne Absturz laufen. Google löscht die Berichte nach 90 Tagen. In den Einstellungen unter „Info“ kannst du „Absturzberichte senden“ jederzeit abschalten.</p>
 
+  <h2>Schutz vor Missbrauch</h2>
+  <p>Damit nur die echte App auf unsere Datenbank zugreift, nutzt sie <strong>Firebase App Check</strong> (Google) zusammen mit App Attest von Apple. Dein Gerät bestätigt dabei, dass die App unverändert ist. Dafür gehen ein technischer Nachweis sowie Angaben zu Gerät, iOS- und App-Version an Apple und Google. Deine Karten, Fotos und dein Name sind nicht enthalten. Der Nachweis dient nur der Sicherheit.</p>
+
   <h2>Analyse &amp; Werbung</h2>
   <p>Nur wenn du zustimmst, zählt die App mit, wie sie genutzt wird, und wertet das mit <strong>Google Analytics for Firebase</strong> (Google) aus. Ohne deine Zustimmung wird nichts davon übertragen. Erfasst werden: geöffnete Seiten und genutzte Funktionen, ob ein Scan die Karte erkannt hat und wie lange das gedauert hat, ob du Pro hast oder gekauft hast, die ungefähre Größe deiner Sammlung, die Sprache der App und der gewählte Markt. Dazu kommen von Google automatisch erfasste Angaben: eine zufällige Installations-ID, Gerätemodell, iOS- und App-Version, die Dauer der Nutzung, In-App-Käufe und der ungefähre Standort (Land, Region, Stadt), abgeleitet aus der IP-Adresse.</p>
   <p>Nie dabei sind: welche Karten du hast, deine Suchbegriffe, Binder-Namen, Preise deiner Karten, Fotos und dein Konto. Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Du kannst sie jederzeit in den Einstellungen unter „Info“ mit „Nutzung mitzählen“ widerrufen; die zufällige ID wird dann auf dem Gerät gelöscht. Google bewahrt die einzelnen Ereignisse höchstens 14 Monate auf.</p>
@@ -127,6 +130,9 @@
 
   <h2>Crash Reports</h2>
   <p>If the app crashes or an error occurs, it sends a report to <strong>Firebase Crashlytics</strong> (Google). It contains the error and where in the program it happened, the device model, the iOS and app version, the time and a random installation ID. We do not add your cards, photos or account details. The reports are only used to fix errors. Each start of the app also sends a short message, so we can see how many run without a crash. Google deletes the reports after 90 days. You can switch off “Send crash reports” at any time in the settings under “Info”.</p>
+
+  <h2>Protection Against Misuse</h2>
+  <p>To make sure only the real app reaches our database, it uses <strong>Firebase App Check</strong> (Google) together with Apple's App Attest. Your device confirms that the app has not been modified. For this, a technical proof and details about the device, the iOS version and the app version are sent to Apple and Google. Your cards, photos and name are not included. The proof is used for security only.</p>
 
   <h2>Analytics &amp; Advertising</h2>
   <p>Only if you agree, the app counts how it is used and evaluates this with <strong>Google Analytics for Firebase</strong> (Google). Without your consent none of this is transmitted. It covers: pages opened and features used, whether a scan recognized the card and how long that took, whether you have or bought Pro, the approximate size of your collection, the app language and the chosen market. Google automatically adds: a random installation ID, the device model, the iOS and app version, how long the app is used, in-app purchases and the approximate location (country, region, city) derived from the IP address.</p>
