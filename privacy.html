@@ -27,16 +27,16 @@
 <body>
   <h1>POKÉ BINDER</h1>
   <h2>Datenschutzerklärung</h2>
-  <p class="date">Zuletzt aktualisiert: 21. Dezember 2026</p>
+  <p class="date">Zuletzt aktualisiert: 25. Dezember 2026</p>
 
   <h2>Überblick</h2>
   <p>Poké Binder ist eine App zum Scannen und Verwalten von Sammelkarten, entwickelt von tmmr. Wir respektieren deine Privatsphäre und legen Wert auf Transparenz beim Umgang mit Daten.</p>
 
   <h2>Lokale Speicherung</h2>
-  <p>Deine Sammlung (Karten, Zustand, Variante, Sprache, Anzahl, Kaufpreis, Binder) und deine Einstellungen werden lokal auf deinem Gerät gespeichert. Die App funktioniert vollständig ohne Konto.</p>
+  <p>Deine Sammlung (Karten, Zustand, Variante, Sprache, Anzahl, Kaufpreis, Binder), deine Wunschliste, deine Zentrierungs-Messungen mit den Fotos dazu und deine Einstellungen werden lokal auf deinem Gerät gespeichert. Die App funktioniert vollständig ohne Konto.</p>
 
   <h2>Kamera &amp; Fotos</h2>
-  <p>Die Kamera wird nur zum Scannen deiner Karten verwendet. Alternativ kannst du ein Foto aus deiner Mediathek auswählen. Die Texterkennung läuft direkt auf deinem Gerät (Apple Vision). Kamerabilder und Fotos werden weder hochgeladen noch an eine Cloud-KI gesendet und nicht in deiner Sammlung gespeichert.</p>
+  <p>Die Kamera wird nur zum Scannen deiner Karten und zum Messen der Zentrierung verwendet. Alternativ kannst du ein Foto aus deiner Mediathek auswählen. Die Texterkennung läuft direkt auf deinem Gerät (Apple Vision). Fotos vom Scannen werden nicht hochgeladen und nicht aufbewahrt. Kein Foto geht an eine Cloud-KI. Wenn du eine Zentrierungs-Messung speicherst, wird das zugeschnittene Foto der Karte ohne Standortdaten auf deinem Gerät gespeichert, bis du die Messung löschst. Nur wenn du den Sync nutzt, wird dieses Foto auch in deinem Konto gespeichert (siehe „Sync (Pro)“).</p>
 
   <h2>Online-Dienste</h2>
   <p>Für Kartendaten, Preise und Wechselkurse ruft die App öffentliche Daten von folgenden Diensten ab. Dabei werden keine persönlichen Daten gesendet; technisch bedingt sieht der jeweilige Dienst deine IP-Adresse.</p>
@@ -44,6 +44,7 @@
     <li><strong>TCGdex</strong> (api.tcgdex.net, assets.tcgdex.net) – Kartendaten und Kartenbilder. Übermittelt werden nur die Suchanfragen zu Karten bzw. Sets.</li>
     <li><strong>Cloudflare</strong> (workers.dev, Cloudflare, Inc., USA) – Preisverläufe und Zuordnungen von Karten zu Preisen, Namen und Bildern. Wir stellen sie dort als Dateien bereit; übermittelt wird nur, welche Datei abgerufen wird.</li>
     <li><strong>TCGplayer</strong> (tcgplayer-cdn.tcgplayer.com, TCGplayer, Inc., USA) – Bilder japanischer Karten, für die TCGdex kein Bild hat, und Bilder japanischer Booster-Packungen. Übermittelt wird nur die Produktnummer des Bildes.</li>
+    <li><strong>Pokémon TCG API</strong> (images.pokemontcg.io) – Logos einzelner Sets, für die TCGdex keines hat. Übermittelt wird nur das Kürzel des Sets.</li>
     <li><strong>GitHub</strong> (raw.githubusercontent.com, GitHub, Inc., USA) – ein Erkennungsindex für den Scanner, der als Datei geladen wird.</li>
     <li><strong>Europäische Zentralbank</strong> – tägliche Wechselkurse für die Währungsumrechnung.</li>
   </ul>
@@ -52,22 +53,33 @@
   <p>Du kannst dich optional mit Apple oder Google anmelden. Die Anmeldung läuft über Firebase Authentication (Google). Dabei werden eine Nutzer-ID sowie – je nach Anbieter – deine E-Mail-Adresse und dein Name verarbeitet. Bei „Mit Apple anmelden“ kannst du deine E-Mail-Adresse verbergen.</p>
 
   <h2>Sync (Pro)</h2>
-  <p>Mit Poké Binder Pro und angemeldetem Konto wird deine Sammlung über Cloud Firestore (Google Firebase) zwischen deinen Geräten abgeglichen. Gespeichert werden je Karte: Karten-ID, Name, Set, Kartennummer, Zustand, Variante, Sprache, Anzahl, Kaufpreis und Binder – außerdem deine Einstellungen (Markt, Währung, Karten- und App-Sprache, Binder). Nur du hast Zugriff auf deine Daten. Preise werden nicht synchronisiert.</p>
+  <p>Mit Poké Binder Pro und angemeldetem Konto wird deine Sammlung über Cloud Firestore (Google Firebase) zwischen deinen Geräten abgeglichen. Gespeichert werden je Karte: Karten-ID, Name, Set, Kartennummer, Zustand, Variante, Sprache, Anzahl, Kaufpreis und Binder. Dazu kommen deine Wunschliste (Karte, Set, Variante, Sprache), deine Binder (Name und Farbe), deine Zentrierungs-Messungen (Messwerte, Zeitpunkt, zugehörige Karte und der Name, den du vergibst) und deine Einstellungen (Markt, Währung, Karten- und App-Sprache). Auch die zugeschnittenen Fotos der Messungen werden dort gespeichert, damit du sie auf allen Geräten siehst. Von gelöschten Einträgen bleibt ein kurzer Vermerk mit Kennung und Zeitpunkt, damit auch deine anderen Geräte sie löschen. Nur du hast Zugriff auf deine Daten. Preise werden nicht synchronisiert.</p>
 
   <h2>Konto löschen</h2>
-  <p>Du kannst dein Konto jederzeit in der App löschen. Dabei werden alle deine Daten in der Cloud (Sammlung und Einstellungen) sowie das Konto selbst endgültig gelöscht; bei Apple wird die Anmeldung zusätzlich widerrufen. Die Karten auf deinem Gerät bleiben erhalten, bis du die App entfernst.</p>
+  <p>Du kannst dein Konto jederzeit in der App löschen. Dabei werden alle deine Daten in der Cloud (Sammlung, Wunschliste, Binder, Messungen mit Fotos und Einstellungen) sowie das Konto selbst endgültig gelöscht; bei Apple wird die Anmeldung zusätzlich widerrufen. Die Daten auf deinem Gerät bleiben erhalten, bis du die App entfernst.</p>
 
   <h2>Sicherung &amp; Export</h2>
-  <p>Die lokale Sicherung (JSON) und der CSV-Export erzeugen eine Datei auf deinem Gerät. Wohin du sie teilst (z. B. Dateien, AirDrop), entscheidest du selbst – die App überträgt sie nirgendwohin.</p>
+  <p>Die lokale Sicherung (JSON) und der CSV-Export erzeugen eine Datei auf deinem Gerät. Die Sicherung enthält auch die Fotos deiner Zentrierungs-Messungen. Wohin du sie teilst (z. B. Dateien, AirDrop), entscheidest du selbst – die App überträgt sie nirgendwohin.</p>
 
   <h2>Käufe</h2>
   <p>Käufe (Poké Binder Pro als Monats-, Jahres- oder Einmalkauf) werden über Apple abgewickelt. Wir erhalten von Apple keine Zahlungsdaten — nur die Information, ob ein Kauf gültig ist. Pro gilt für deine Apple-ID, nicht für dein Konto in der App.</p>
 
+  <h2>Absturzberichte</h2>
+  <p>Stürzt die App ab oder tritt ein Fehler auf, sendet sie einen Bericht an <strong>Firebase Crashlytics</strong> (Google). Er enthält den Fehler und die Stelle im Programm, Gerätemodell, iOS- und App-Version, den Zeitpunkt und eine zufällige Installations-ID. Deine Karten, Fotos und Kontodaten fügen wir nicht hinzu. Die Berichte dienen nur dazu, Fehler zu beheben. Außerdem geht bei jedem Start der App eine kurze Meldung ein, damit wir sehen, wie viele Starts ohne Absturz laufen. Google löscht die Berichte nach 90 Tagen. In den Einstellungen unter „Info“ kannst du „Absturzberichte senden“ jederzeit abschalten.</p>
+
   <h2>Analyse &amp; Werbung</h2>
-  <p>Poké Binder enthält keine Werbung und keine Analyse- oder Tracking-Tools. Es werden keine Nutzungsstatistiken erhoben.</p>
+  <p>Nur wenn du zustimmst, zählt die App mit, wie sie genutzt wird, und wertet das mit <strong>Google Analytics for Firebase</strong> (Google) aus. Ohne deine Zustimmung wird nichts davon übertragen. Erfasst werden: geöffnete Seiten und genutzte Funktionen, ob ein Scan die Karte erkannt hat und wie lange das gedauert hat, ob du Pro hast oder gekauft hast, die ungefähre Größe deiner Sammlung, die Sprache der App und der gewählte Markt. Dazu kommen von Google automatisch erfasste Angaben: eine zufällige Installations-ID, Gerätemodell, iOS- und App-Version, die Dauer der Nutzung, In-App-Käufe und der ungefähre Standort (Land, Region, Stadt), abgeleitet aus der IP-Adresse.</p>
+  <p>Nie dabei sind: welche Karten du hast, deine Suchbegriffe, Binder-Namen, Preise deiner Karten, Fotos und dein Konto. Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Du kannst sie jederzeit in den Einstellungen unter „Info“ mit „Nutzung mitzählen“ widerrufen; die zufällige ID wird dann auf dem Gerät gelöscht. Google bewahrt die einzelnen Ereignisse höchstens 14 Monate auf.</p>
+  <p>Poké Binder enthält keine Werbung, verwendet keine Werbe-ID und verfolgt dich nicht über andere Apps oder Websites hinweg.</p>
 
   <h2>Änderungen</h2>
   <p>Wir passen diese Erklärung bei Bedarf an. Änderungen erscheinen auf dieser Seite mit neuem Datum.</p>
+
+  <h2>Verantwortlich</h2>
+  <p>Tom Maier, <a href="mailto:turnonandroiddeveloper@gmail.com">turnonandroiddeveloper@gmail.com</a></p>
+
+  <h2>Deine Rechte</h2>
+  <p>Du kannst Auskunft über deine gespeicherten Daten, ihre Berichtigung, Löschung, Einschränkung und Herausgabe verlangen, der Verarbeitung widersprechen und dich bei einer Datenschutz-Aufsichtsbehörde beschweren.</p>
 
   <h2>Kontakt</h2>
   <p>Hast du Fragen zum Datenschutz? Schreib uns einfach an <a href="mailto:turnonandroiddeveloper@gmail.com">turnonandroiddeveloper@gmail.com</a> — wir gehen sorgsam mit deinen Daten um.</p>
@@ -76,16 +88,16 @@
 
   <h1>POKÉ BINDER</h1>
   <h2>Privacy Policy</h2>
-  <p class="date">Last updated: December 21, 2026</p>
+  <p class="date">Last updated: December 25, 2026</p>
 
   <h2>Overview</h2>
   <p>Poké Binder is an app for scanning and managing trading cards, developed by tmmr. We respect your privacy and are committed to transparency about data practices.</p>
 
   <h2>Local Storage</h2>
-  <p>Your collection (cards, condition, variant, language, quantity, price paid, binders) and your settings are stored locally on your device. The app works fully without an account.</p>
+  <p>Your collection (cards, condition, variant, language, quantity, price paid, binders), your wishlist, your centering measurements with their photos, and your settings are stored locally on your device. The app works fully without an account.</p>
 
   <h2>Camera &amp; Photos</h2>
-  <p>The camera is used only to scan your cards. You can also pick a photo from your library. Text recognition runs on your device (Apple Vision). Camera images and photos are never uploaded or sent to a cloud AI, and are not saved in your collection.</p>
+  <p>The camera is used only to scan your cards and to measure their centering. You can also pick a photo from your library. Text recognition runs on your device (Apple Vision). Photos taken for scanning are not uploaded and not kept. No photo is sent to a cloud AI. When you save a centering measurement, the cropped photo of the card is stored on your device, without location data, until you delete the measurement. Only if you use sync is this photo also stored in your account (see “Sync (Pro)”).</p>
 
   <h2>Online Services</h2>
   <p>For card data, prices and exchange rates the app fetches public data from the services below. No personal data is sent; for technical reasons each service sees your IP address.</p>
@@ -93,6 +105,7 @@
     <li><strong>TCGdex</strong> (api.tcgdex.net, assets.tcgdex.net) – card data and card images. Only the card or set queries are transmitted.</li>
     <li><strong>Cloudflare</strong> (workers.dev, Cloudflare, Inc., USA) – price histories and the files that match cards to prices, names and images. We provide them there as files; only which file is requested is transmitted.</li>
     <li><strong>TCGplayer</strong> (tcgplayer-cdn.tcgplayer.com, TCGplayer, Inc., USA) – images of Japanese cards that TCGdex has no image for, and images of Japanese booster packs. Only the product number of the image is transmitted.</li>
+    <li><strong>Pokémon TCG API</strong> (images.pokemontcg.io) – logos of sets that TCGdex has none for. Only the short code of the set is transmitted.</li>
     <li><strong>GitHub</strong> (raw.githubusercontent.com, GitHub, Inc., USA) – a recognition index for the scanner, downloaded as a file.</li>
     <li><strong>European Central Bank</strong> – daily exchange rates for currency conversion.</li>
   </ul>
@@ -101,22 +114,33 @@
   <p>You can optionally sign in with Apple or Google. Sign-in is handled by Firebase Authentication (Google). This processes a user ID and — depending on the provider — your email address and name. With “Sign in with Apple” you can hide your email address.</p>
 
   <h2>Sync (Pro)</h2>
-  <p>With Poké Binder Pro and a signed-in account, your collection is kept in step across your devices via Cloud Firestore (Google Firebase). Stored per card: card ID, name, set, card number, condition, variant, language, quantity, price paid and binder — plus your settings (market, currency, card and app language, binders). Only you can access your data. Prices are not synced.</p>
+  <p>With Poké Binder Pro and a signed-in account, your collection is kept in step across your devices via Cloud Firestore (Google Firebase). Stored per card: card ID, name, set, card number, condition, variant, language, quantity, price paid and binder. Also stored are your wishlist (card, set, variant, language), your binders (name and color), your centering measurements (values, time, the card they belong to and the name you give them) and your settings (market, currency, card and app language). The cropped photos of the measurements are stored there too, so you see them on all your devices. A short note with ID and time remains of deleted entries, so your other devices delete them too. Only you can access your data. Prices are not synced.</p>
 
   <h2>Deleting Your Account</h2>
-  <p>You can delete your account in the app at any time. This permanently deletes all your cloud data (collection and settings) and the account itself; for Apple, the sign-in is also revoked. The cards on your device remain until you remove the app.</p>
+  <p>You can delete your account in the app at any time. This permanently deletes all your cloud data (collection, wishlist, binders, measurements with photos and settings) and the account itself; for Apple, the sign-in is also revoked. The data on your device remains until you remove the app.</p>
 
   <h2>Backup &amp; Export</h2>
-  <p>The local backup (JSON) and the CSV export create a file on your device. Where you share it (e.g. Files, AirDrop) is up to you — the app does not upload it anywhere.</p>
+  <p>The local backup (JSON) and the CSV export create a file on your device. The backup also contains the photos of your centering measurements. Where you share it (e.g. Files, AirDrop) is up to you — the app does not upload it anywhere.</p>
 
   <h2>Purchases</h2>
   <p>Purchases (Poké Binder Pro as a monthly, yearly or one-time purchase) are handled by Apple. We never receive your payment details from Apple — only whether a purchase is valid. Pro belongs to your Apple ID, not to your account in the app.</p>
 
+  <h2>Crash Reports</h2>
+  <p>If the app crashes or an error occurs, it sends a report to <strong>Firebase Crashlytics</strong> (Google). It contains the error and where in the program it happened, the device model, the iOS and app version, the time and a random installation ID. We do not add your cards, photos or account details. The reports are only used to fix errors. Each start of the app also sends a short message, so we can see how many run without a crash. Google deletes the reports after 90 days. You can switch off “Send crash reports” at any time in the settings under “Info”.</p>
+
   <h2>Analytics &amp; Advertising</h2>
-  <p>Poké Binder contains no ads and no analytics or tracking tools. No usage statistics are collected.</p>
+  <p>Only if you agree, the app counts how it is used and evaluates this with <strong>Google Analytics for Firebase</strong> (Google). Without your consent none of this is transmitted. It covers: pages opened and features used, whether a scan recognized the card and how long that took, whether you have or bought Pro, the approximate size of your collection, the app language and the chosen market. Google automatically adds: a random installation ID, the device model, the iOS and app version, how long the app is used, in-app purchases and the approximate location (country, region, city) derived from the IP address.</p>
+  <p>Never included: which cards you own, your search terms, binder names, the prices of your cards, photos and your account. The legal basis is your consent (Art. 6(1)(a) GDPR). You can withdraw it at any time in the settings under “Info” with “Count usage”; the random ID is then deleted from the device. Google keeps the individual events for no longer than 14 months.</p>
+  <p>Poké Binder contains no ads, uses no advertising ID and does not track you across other apps or websites.</p>
 
   <h2>Changes</h2>
   <p>We may update this policy from time to time. Changes will be reflected on this page with an updated date.</p>
+
+  <h2>Controller</h2>
+  <p>Tom Maier, <a href="mailto:turnonandroiddeveloper@gmail.com">turnonandroiddeveloper@gmail.com</a></p>
+
+  <h2>Your Rights</h2>
+  <p>You can request access to your stored data, its correction, deletion, restriction and transfer, object to its processing, and lodge a complaint with a data protection authority.</p>
 
   <h2>Contact</h2>
   <p>Questions about privacy? Just reach out at <a href="mailto:turnonandroiddeveloper@gmail.com">turnonandroiddeveloper@gmail.com</a> — we treat your data with care.</p>
