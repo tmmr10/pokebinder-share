@@ -27,7 +27,7 @@
 <body>
   <h1>POKÉ BINDER</h1>
   <h2>Datenschutzerklärung</h2>
-  <p class="date">Zuletzt aktualisiert: 27. Dezember 2026</p>
+  <p class="date">Zuletzt aktualisiert: 30. Dezember 2026</p>
 
   <h2>Überblick</h2>
   <p>Poké Binder ist eine App zum Scannen und Verwalten von Sammelkarten, entwickelt von tmmr. Wir respektieren deine Privatsphäre und legen Wert auf Transparenz beim Umgang mit Daten.</p>
@@ -43,7 +43,7 @@
   <p>Für Kartendaten, Preise und Wechselkurse ruft die App öffentliche Daten von folgenden Diensten ab. Dabei werden keine persönlichen Daten gesendet; technisch bedingt sieht der jeweilige Dienst deine IP-Adresse.</p>
   <ul>
     <li><strong>TCGdex</strong> (api.tcgdex.net, assets.tcgdex.net) – Kartendaten und Kartenbilder. Übermittelt werden nur die Suchanfragen zu Karten bzw. Sets.</li>
-    <li><strong>Cloudflare</strong> (workers.dev, Cloudflare, Inc., USA) – Preisverläufe und Zuordnungen von Karten zu Preisen, Namen und Bildern. Wir stellen sie dort als Dateien bereit; übermittelt wird nur, welche Datei abgerufen wird. Wenn du angemeldet bist, läuft dort auch die Prüfung von Poké Binder Pro (siehe „Käufe“).</li>
+    <li><strong>Cloudflare</strong> (workers.dev, Cloudflare, Inc., USA) – Preisverläufe und Zuordnungen von Karten zu Preisen, Namen und Bildern. Wir stellen sie dort als Dateien bereit; übermittelt wird nur, welche Datei abgerufen wird. Wenn du angemeldet bist, läuft dort auch die Prüfung von Poké Binder Pro (siehe „Käufe“). Auch Meldungen aus „Problem melden“ gehen dorthin (siehe „Problem melden“).</li>
     <li><strong>TCGplayer</strong> (tcgplayer-cdn.tcgplayer.com, TCGplayer, Inc., USA) – Bilder japanischer Karten, für die TCGdex kein Bild hat, und Bilder japanischer Booster-Packungen. Übermittelt wird nur die Produktnummer des Bildes.</li>
     <li><strong>Pokémon TCG API</strong> (images.pokemontcg.io) – Logos einzelner Sets, für die TCGdex keines hat. Übermittelt wird nur das Kürzel des Sets.</li>
     <li><strong>GitHub</strong> (raw.githubusercontent.com, GitHub, Inc., USA) – ein Erkennungsindex für den Scanner, der als Datei geladen wird.</li>
@@ -69,6 +69,11 @@
   <p>Käufe (Poké Binder Pro als Monats-, Jahres- oder Einmalkauf) werden über den Store abgewickelt, in dem du kaufst: Apple oder Google Play. Wir erhalten von dort keine Zahlungsdaten — nur die Information, ob ein Kauf gültig ist.</p>
   <p>Ohne Konto gilt Pro für deine Apple-ID bzw. dein Google-Konto im Store. Bist du in der App angemeldet, gilt Pro auf allen Geräten mit diesem Konto. Dafür speichern wir auf unserem Server bei Cloudflare deine Nutzer-ID, die Kaufkennung des Stores, die Art des Kaufs, bis wann er gilt und wann wir ihn zuletzt geprüft haben. Bei jeder Anfrage wird außerdem dein Anmeldenachweis übertragen, der deine E-Mail-Adresse und deinen Namen enthalten kann, und Cloudflare sieht die IP-Adresse. Wir speichern davon nur die Nutzer-ID. Ob der Kauf noch gültig ist, fragen wir mit der Kaufkennung regelmäßig bei Apple oder Google nach.</p>
   <p>Löschst du dein Konto, löschen wir auch diese Zuordnung. Ist der Server in dem Moment nicht erreichbar, wird sie gelöscht, nachdem sie gut 13 Monate nicht mehr abgefragt wurde. Der Kauf selbst bleibt bei Apple oder Google bestehen; ein Abo kündigst du dort.</p>
+
+  <h2>Problem melden</h2>
+  <p>Du kannst uns ein Problem mit einer Karte oder mit der App direkt aus der App melden. Das ist freiwillig, und gesendet wird nur, wenn du auf „Senden“ tippst. Wir speichern dann auf unserem Server bei Cloudflare: den Zeitpunkt, den gewählten Grund, deinen Text, die App-Version und die Systemversion. Meldest du eine Karte, kommen die Karte, ihre Sprache und Variante und der angezeigte Preis dazu. Bitte schreibe keine persönlichen Angaben in den Text.</p>
+  <p>Nicht gesendet werden dein Konto, deine E-Mail-Adresse, dein Gerätemodell, deine Sammlung und deine Fotos. Cloudflare sieht die IP-Adresse; sie dient etwa eine Minute lang nur dazu, die Zahl der Meldungen zu begrenzen, und wird nicht mit der Meldung gespeichert.</p>
+  <p>Damit wir neue Meldungen sehen, wird ihr Inhalt in ein privates, nur für uns zugängliches Projekt bei <strong>GitHub</strong> (GitHub, Inc., USA) übertragen. GitHub schickt uns davon eine Kopie per E-Mail. Die Meldungen dienen nur dazu, Fehler zu finden und zu beheben. Bei Cloudflare wird eine Meldung, die älter als ein Jahr ist, gelöscht, sobald die nächste neue Meldung eingeht; bei GitHub wird sie nach etwa einem Jahr automatisch gelöscht. Die E-Mails löschen wir von Hand, spätestens nach einem Jahr. Wir können Meldungen keiner Person zuordnen. Möchtest du eine früher löschen lassen, nenne uns per E-Mail den ungefähren Zeitpunkt und den Inhalt.</p>
 
   <h2>Absturzberichte</h2>
   <p>Stürzt die App ab oder tritt ein Fehler auf, sendet sie einen Bericht an <strong>Firebase Crashlytics</strong> (Google). Er enthält den Fehler und die Stelle im Programm, Gerätemodell, System- und App-Version, den Zeitpunkt und eine zufällige Installations-ID. Deine Karten, Fotos und Kontodaten fügen wir nicht hinzu. Die Berichte dienen nur dazu, Fehler zu beheben. Außerdem geht bei jedem Start der App eine kurze Meldung ein, damit wir sehen, wie viele Starts ohne Absturz laufen. Google löscht die Berichte nach 90 Tagen. In den Einstellungen unter „Info“ kannst du „Absturzberichte senden“ jederzeit abschalten.</p>
@@ -97,7 +102,7 @@
 
   <h1>POKÉ BINDER</h1>
   <h2>Privacy Policy</h2>
-  <p class="date">Last updated: December 27, 2026</p>
+  <p class="date">Last updated: December 30, 2026</p>
 
   <h2>Overview</h2>
   <p>Poké Binder is an app for scanning and managing trading cards, developed by tmmr. We respect your privacy and are committed to transparency about data practices.</p>
@@ -113,7 +118,7 @@
   <p>For card data, prices and exchange rates the app fetches public data from the services below. No personal data is sent; for technical reasons each service sees your IP address.</p>
   <ul>
     <li><strong>TCGdex</strong> (api.tcgdex.net, assets.tcgdex.net) – card data and card images. Only the card or set queries are transmitted.</li>
-    <li><strong>Cloudflare</strong> (workers.dev, Cloudflare, Inc., USA) – price histories and the files that match cards to prices, names and images. We provide them there as files; only which file is requested is transmitted. If you are signed in, the check for Poké Binder Pro also runs there (see “Purchases”).</li>
+    <li><strong>Cloudflare</strong> (workers.dev, Cloudflare, Inc., USA) – price histories and the files that match cards to prices, names and images. We provide them there as files; only which file is requested is transmitted. If you are signed in, the check for Poké Binder Pro also runs there (see “Purchases”). Reports sent with “Report a problem” go there too (see “Reporting a Problem”).</li>
     <li><strong>TCGplayer</strong> (tcgplayer-cdn.tcgplayer.com, TCGplayer, Inc., USA) – images of Japanese cards that TCGdex has no image for, and images of Japanese booster packs. Only the product number of the image is transmitted.</li>
     <li><strong>Pokémon TCG API</strong> (images.pokemontcg.io) – logos of sets that TCGdex has none for. Only the short code of the set is transmitted.</li>
     <li><strong>GitHub</strong> (raw.githubusercontent.com, GitHub, Inc., USA) – a recognition index for the scanner, downloaded as a file.</li>
@@ -139,6 +144,11 @@
   <p>Purchases (Poké Binder Pro as a monthly, yearly or one-time purchase) are handled by the store you buy from: Apple or Google Play. We never receive your payment details from them — only whether a purchase is valid.</p>
   <p>Without an account, Pro belongs to your Apple ID or your Google account in the store. If you are signed in to the app, Pro works on all devices using that account. For this, we store on our server at Cloudflare your user ID, the store’s purchase identifier, the type of purchase, how long it is valid and when we last checked it. Each request also sends your proof of sign-in, which may contain your email address and name, and Cloudflare sees the IP address. Of these, we store only the user ID. We use the purchase identifier to ask Apple or Google regularly whether the purchase is still valid.</p>
   <p>If you delete your account, we also delete this link. If the server cannot be reached at that moment, it is deleted once it has not been requested for just over 13 months. The purchase itself remains with Apple or Google; you cancel a subscription there.</p>
+
+  <h2>Reporting a Problem</h2>
+  <p>You can report a problem with a card or with the app directly from the app. This is voluntary, and a report is only sent when you tap “Send”. We then store on our server at Cloudflare: the time, the reason you chose, your text, the app version and the system version. If you report a card, the card, its language and variant and the price shown are added. Please do not put personal details in the text.</p>
+  <p>Your account, email address, device model, collection and photos are not sent. Cloudflare sees the IP address; for about a minute it is used only to limit the number of reports, and it is not stored with the report.</p>
+  <p>So that we see new reports, their content is transferred to a private project at <strong>GitHub</strong> (GitHub, Inc., USA) that only we can access. GitHub sends us a copy by email. The reports are only used to find and fix errors. At Cloudflare, a report more than a year old is deleted as soon as the next new report arrives; at GitHub it is deleted automatically after about a year. We delete the emails by hand, after one year at the latest. We cannot match reports to a person. If you want one deleted earlier, email us the approximate time and what it said.</p>
 
   <h2>Crash Reports</h2>
   <p>If the app crashes or an error occurs, it sends a report to <strong>Firebase Crashlytics</strong> (Google). It contains the error and where in the program it happened, the device model, the system and app version, the time and a random installation ID. We do not add your cards, photos or account details. The reports are only used to fix errors. Each start of the app also sends a short message, so we can see how many run without a crash. Google deletes the reports after 90 days. You can switch off “Send crash reports” at any time in the settings under “Info”.</p>
